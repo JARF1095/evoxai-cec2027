@@ -1,0 +1,551 @@
+/* 01. Design tokens and base styles */
+:root {
+    --navy: #102b40;
+    --deep: #0a2031;
+    --ink: #24394a;
+    --muted: #536777;
+    --teal: #08766e;
+    --mint: #9ce7d5;
+    --paper: #ffffff;
+    --band: #f1f6f5;
+    --line: #d9e5e3;
+    --radius: 16px;
+    --shadow: 0 12px 36px rgba(16, 43, 64, 0.07);
+}
+
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+}
+a {
+    color: var(--teal);
+    text-underline-offset: 4px;
+}
+a:focus-visible {
+    outline: 3px solid #d9a73b;
+    outline-offset: 4px;
+}
+img, svg {
+    max-width: 100%;
+}
+[hidden] {
+    display: none !important;
+}
+.wrap {
+    width: min(1160px, 90%);
+    margin-inline: auto;
+}
+.skip-link {
+    position: fixed;
+    left: 12px;
+    top: -100px;
+    padding: 12px;
+    background: white;
+    z-index: 20;
+}
+.skip-link:focus {
+    top: 12px;
+}
+h1, h2, h3, p {
+    margin-top: 0;
+}
+h2 {
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+    margin-bottom: 32px;
+}
+h3 {
+    color: var(--navy);
+    line-height: 1.35;
+}
+.section {
+    padding: 80px 0;
+}
+.band {
+    background: var(--band);
+}
+.kicker, .eyebrow {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .15em;
+    font-weight: 750;
+    color: var(--teal);
+    margin-bottom: 12px;
+}
+
+/* 02. Navigation */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 17px 0;
+}
+.brand {
+    font-size: 25px;
+    font-weight: 850;
+    color: var(--navy);
+    text-decoration: none;
+    letter-spacing: -.06em;
+    white-space: nowrap;
+}
+.brand span {
+    color: var(--teal);
+}
+.brand small {
+    font-size: 12px;
+    letter-spacing: .02em;
+    margin-left: 8px;
+    color: var(--muted);
+}
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+.nav-links a {
+    font-size: 14px;
+    font-weight: 650;
+    color: var(--ink);
+    text-decoration: none;
+}
+.nav-links a:hover {
+    color: var(--teal);
+    text-decoration: underline;
+}
+
+/* 03. Hero and event summary */
+.hero {
+    background: radial-gradient(ellipse at 90% 25%, #194e59 0%, transparent 65%), var(--deep);
+    color: white;
+    padding: 82px 0 88px;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+.hero .eyebrow, .submission-card .eyebrow {
+    color: var(--mint);
+}
+.hero h1 {
+    font-size: clamp(38px, 5.3vw, 67px);
+    line-height: 1.07;
+    letter-spacing: -.045em;
+    margin: 18px 0 24px;
+}
+.hero h1 em {
+    font-style: normal;
+    color: var(--mint);
+}
+.subtitle {
+    font-size: clamp(19px, 2.4vw, 25px);
+    line-height: 1.45;
+    color: #d9e7ec;
+}
+.status {
+    color: #bed0db;
+    font-size: 13px;
+}
+.hero-art {
+    padding: 12px;
+    border: 1px solid #39616d;
+    border-radius: 24px;
+    background: rgba(255,255,255,.025);
+}
+.hero-art svg {
+    display: block;
+    width: 100%;
+}
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-weight: 750;
+    font-size: 14px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: background .2s, color .2s;
+}
+.primary {
+    background: var(--mint);
+    color: var(--deep);
+}
+.primary:hover {
+    background: #c8f5e8;
+}
+.outline {
+    border-color: #70919e;
+    color: white;
+}
+.outline:hover {
+    background: #234a5c;
+}
+.event-strip {
+    background: var(--band);
+    border-bottom: 1px solid var(--line);
+}
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 25px 0;
+}
+.event-grid > div {
+    padding: 4px 20px;
+    border-left: 1px solid var(--line);
+}
+.event-grid > div:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+.event-grid span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+.event-grid strong {
+    color: var(--navy);
+    font-size: 15px;
+}
+
+/* 04. Research vision */
+.vision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 36px;
+}
+.vision-card {
+    background: var(--band);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--teal);
+    border-radius: var(--radius);
+    padding: 28px;
+}
+.direction {
+    display: inline-block;
+    color: var(--teal);
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+.vision-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.vision-card p {
+    margin-bottom: 0;
+}
+.about-copy {
+    max-width: 930px;
+}
+.about-copy p {
+    margin-bottom: 18px;
+}
+
+/* 05. Research topics */
+.topics-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.topics-grid li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+}
+.topic-number {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    background: #e1f2ed;
+    color: var(--teal);
+    font-weight: 800;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+/* 06. Paper submission */
+.submission-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 44px;
+    align-items: start;
+}
+.submission-copy h3 {
+    margin: 24px 0 12px;
+}
+.steps {
+    padding-left: 24px;
+}
+.steps li {
+    padding-left: 6px;
+    margin-bottom: 13px;
+}
+.steps li::marker {
+    color: var(--teal);
+    font-weight: 800;
+}
+.submission-card {
+    background: var(--navy);
+    color: #deeaef;
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.deadline {
+    color: white;
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -.05em;
+}
+.deadline span {
+    display: block;
+    color: var(--mint);
+    font-size: 23px;
+    letter-spacing: 0;
+    margin-top: 8px;
+}
+.requirements {
+    margin: 24px 0;
+    padding-left: 20px;
+    font-size: 14px;
+}
+.submission-card .button {
+    width: 100%;
+    text-align: center;
+}
+.light-link {
+    display: block;
+    color: var(--mint);
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+/* 07. Important dates */
+.dates-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+.dates-table th, .dates-table td {
+    padding: 19px 24px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+.dates-table th {
+    width: 32%;
+    color: var(--navy);
+    font-size: 15px;
+}
+.dates-table .highlight-date {
+    background: #dff3ed;
+    color: #075b51;
+    font-weight: 750;
+}
+.dates-table .highlight-date th {
+    color: #075b51;
+}
+.dates-note {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 22px 0 0;
+}
+
+/* 08. Organizers */
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+.person {
+    text-align: center;
+    padding: 32px 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow-wrap: anywhere;
+}
+.portrait {
+    width: 160px;
+    height: 160px;
+    max-width: 100%;
+    border-radius: 50%;
+    border: 5px solid #dff1ed;
+    background: #e9f4f1;
+    color: var(--teal);
+    margin: 0 auto 22px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+.portrait span {
+    font-size: 36px;
+    font-weight: 750;
+}
+.portrait img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.person h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+.person p {
+    font-size: 14px;
+    color: var(--muted);
+    min-height: 49px;
+    margin-bottom: 12px;
+}
+.person a {
+    font-size: 13px;
+}
+
+/* 09. Footer */
+.site-footer {
+    padding: 42px 0;
+    background: var(--deep);
+    color: #d4e3eb;
+    font-size: 14px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 28px;
+    align-items: start;
+}
+.site-footer strong {
+    color: white;
+}
+.site-footer p {
+    margin: 5px 0;
+}
+.site-footer a {
+    color: var(--mint);
+}
+.back-top {
+    white-space: nowrap;
+}
+
+/* 10. Responsive layout and reduced motion */
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr 0.7fr;
+        gap: 20px;
+    }
+    .nav-links {
+        gap: 14px;
+    }
+    .submission-grid {
+        gap: 24px;
+    }
+    .people-grid {
+        gap: 12px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 700px) {
+    html {
+        scroll-padding-top: 145px;
+    }
+    .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 10px 0;
+    }
+    .nav-links {
+        gap: 8px 15px;
+    }
+    .nav-links a {
+        font-size: 13px;
+    }
+    .hero {
+        padding: 48px 0;
+    }
+    .section {
+        padding: 50px 0;
+    }
+    .hero-grid, .vision-grid, .topics-grid, .submission-grid, .people-grid, .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-art {
+        max-width: 320px;
+    }
+    .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px 0;
+    }
+    .event-grid > div {
+        padding: 4px 10px;
+    }
+    .event-grid > div:nth-child(odd) {
+        border-left: 0;
+        padding-left: 0;
+    }
+    .dates-table th, .dates-table td {
+        padding: 14px 10px;
+        font-size: 14px;
+    }
+    .dates-table th {
+        width: 40%;
+    }
+    .person p {
+        min-height: 0;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+        transition: none !important;
+    }
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explainable Evolutionary Intelligence (EvoXAI), a proposed special session at IEEE CEC 2027.">
+    <title>EvoXAI 2027 | Explainable Evolutionary Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- 01. Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="wrap nav-inner">
+            <a class="brand" href="#home">Evo<span>XAI</span><small>2027</small></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#topics">Topics</a>
+                <a href="#submission">Submission</a>
+                <a href="#dates">Dates</a>
+                <a href="#organizers">Organizers</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 02. Hero -->
+    <header id="home" class="hero">
+        <div class="wrap hero-grid">
+            <div>
+                <p class="eyebrow">IEEE CEC 2027 / Special session proposal</p>
+                <h1>Explainable Evolutionary <em>Intelligence</em> (EvoXAI)</h1>
+                <p class="subtitle">Evolutionary Computation for XAI and XAI for Evolutionary Search</p>
+                <p class="status">Proposed session · Conference confirmation pending.</p>
+                <div class="actions">
+                    <a class="button primary" href="#submission">Call for papers <span aria-hidden="true">↗</span></a>
+                    <a class="button outline" href="#topics">Explore research topics</a>
+                </div>
+            </div>
+            <!-- Decorative, conceptual diagram; no external assets required. -->
+            <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <circle cx="2" cy="2" r="1" fill="#6fd9cf" opacity=".18"/>
+                        </pattern>
+                    </defs>
+                    <rect width="360" height="300" fill="url(#dots)"/>
+                    <g fill="none" stroke="#70ded2" stroke-width="1.2" opacity=".55">
+                        <path d="M35 55L95 30L145 85L80 120L35 55 M35 55L25 145L80 120L125 155L145 85 M25 145L65 205L125 155L110 235L65 205 M95 30L80 120"/>
+                        <circle cx="180" cy="150" r="125" stroke-dasharray="3 8"/>
+                        <path d="M153 115H202L193 106M202 115L193 124 M202 175H153L162 166M153 175L162 184" stroke-width="2.5"/>
+                    </g>
+                    <g fill="#8aeadb">
+                        <circle cx="35" cy="55" r="6"/><circle cx="95" cy="30" r="5"/>
+                        <circle cx="145" cy="85" r="8"/><circle cx="80" cy="120" r="10"/>
+                        <circle cx="25" cy="145" r="5"/><circle cx="125" cy="155" r="7"/>
+                        <circle cx="65" cy="205" r="6"/><circle cx="110" cy="235" r="5"/>
+                    </g>
+                    <rect x="220" y="55" width="125" height="175" rx="15" fill="#153b50" stroke="#5b9eaa"/>
+                    <g fill="#8aeadb"><rect x="237" y="80" width="87" height="12" rx="3"/>
+                        <rect x="237" y="107" width="56" height="12" rx="3" opacity=".8"/>
+                        <rect x="237" y="134" width="72" height="12" rx="3" opacity=".65"/>
+                        <rect x="237" y="161" width="37" height="12" rx="3" opacity=".5"/>
+                        <rect x="237" y="188" width="63" height="12" rx="3" opacity=".4"/></g>
+                    <g fill="#d7eee9" font-family="system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+                        <text x="85" y="278">EVOLUTION</text><text x="283" y="278">EXPLAINABILITY</text>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </header>
+    <div class="event-strip">
+        <div class="wrap event-grid">
+            <div><span>Conference</span><strong>IEEE CEC 2027</strong></div>
+            <div><span>Location</span><strong>Edinburgh</strong></div>
+            <div><span>Conference dates</span><strong>25–28 July 2027</strong></div>
+            <div><span>Paper deadline</span><strong>28 February 2027</strong></div>
+        </div>
+    </div>
+
+    <main id="main">
+        <!-- 03. Research vision -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <p class="kicker">01 / Research vision</p>
+                <h2>About the Special Session</h2>
+                <div class="vision-grid">
+                    <article class="vision-card">
+                        <span class="direction">EC → XAI</span>
+                        <h3>Evolutionary Computation for XAI</h3>
+                        <p>Interpretable model discovery, feature selection, symbolic regression, counterfactual explanations and multi-objective optimization of explanation quality.</p>
+                    </article>
+                    <article class="vision-card">
+                        <span class="direction">XAI → EC</span>
+                        <h3>XAI for Evolutionary Search</h3>
+                        <p>Understanding search dynamics, operators, populations, fitness landscapes, algorithm behavior and optimization trade-offs.</p>
+                    </article>
+                </div>
+                <div class="about-copy">
+                    <p>
+                        Explainability is becoming a central requirement for AI and optimization systems used
+                        in scientific, engineering, and high-stakes applications. Evolutionary Computation
+                        (EC) is particularly well suited to this challenge because population-based search,
+                        flexible representations, and multi-objective optimization can explicitly balance
+                        predictive or optimization performance with interpretability, sparsity, complexity,
+                        and robustness. Evolutionary methods can therefore support interpretable model
+                        discovery, feature selection and construction, symbolic regression, rule extraction,
+                        counterfactual and prototype generation, surrogate modeling, and the optimization of
+                        explanation methods themselves.
+                    </p>
+                    <p>
+                        The relationship is also important in the opposite direction. Although evolutionary
+                        and swarm-based algorithms can produce high-quality solutions, their search dynamics
+                        are often difficult to interpret. Explainable AI (XAI), sensitivity analysis,
+                        landscape analysis, interpretable surrogates, and visualization can help reveal which
+                        variables and operators drive search, how populations and solution trajectories
+                        evolve, why an algorithm behaves differently across problems, and how trade-offs in
+                        multi-objective optimization can be communicated.
+                    </p>
+                    <p>
+                        This Special Session proposes “Explainable Evolutionary Intelligence (EvoXAI)” as a
+                        bidirectional research theme: Evolutionary Computation for Explainable AI and
+                        Explainable AI for Evolutionary Search. It invites methodological, theoretical,
+                        benchmarking, and application-oriented contributions on interpretable evolutionary
+                        learning; genetic programming and symbolic models; evolutionary feature selection;
+                        counterfactual and contrastive explanations; multi-objective optimization of
+                        performance and interpretability; explainability of search dynamics, operators,
+                        fitness landscapes, parameter adaptation, and algorithm selection; explainable
+                        surrogate-assisted and quality-diversity optimization; causal and human-centered
+                        EvoXAI; and emerging intersections with neuroevolution, large language models, and
+                        foundation models.
+                    </p>
+                    <p>
+                        The session is closely aligned with CEC 2027 themes in evolutionary learning, machine
+                        learning for optimization, multi-objective optimization, fitness landscape analysis,
+                        automated heuristic design, real-world applications, and responsible AI. Its expected
+                        impact is to connect currently dispersed research efforts, encourage quantitative and
+                        reproducible evaluation of explanation quality, and stimulate new methods that make
+                        both AI models and evolutionary search processes more understandable, reliable, and
+                        actionable.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Research topics -->
+        <section id="topics" class="section band">
+            <div class="wrap">
+                <p class="kicker">02 / Research directions</p>
+                <h2>Scope and Topics</h2>
+                <ol class="topics-grid">
+                    <li><span class="topic-number" aria-hidden="true">01</span>
+                        <span>Evolutionary algorithms for XAI and interpretable machine learning</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">02</span>
+                        <span>Genetic programming, symbolic regression, rule discovery, and interpretable model construction</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">03</span>
+                        <span>Evolutionary feature selection/construction and explanation-aware representation learning</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">04</span>
+                        <span>Evolutionary generation of counterfactual, contrastive, and prototype-based explanations</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">05</span>
+                        <span>Multi-objective optimization of performance, complexity, sparsity, robustness, and interpretability</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">06</span>
+                        <span>Evolutionary optimization and quantitative evaluation of XAI methods</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">07</span>
+                        <span>Explainability of evolutionary search dynamics, operators, populations, and solution trajectories</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">08</span>
+                        <span>Interpretable fitness-landscape, sensitivity, and algorithm-behavior analysis</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">09</span>
+                        <span>Explainable surrogate-assisted, multi-objective, quality-diversity, and adaptive optimization</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">10</span>
+                        <span>Explainable algorithm selection, configuration, hyper-heuristics, and automated algorithm design</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">11</span>
+                        <span>EvoXAI with neuroevolution, causal methods, large language models, and foundation models</span>
+                    </li>
+                    <li><span class="topic-number" aria-hidden="true">12</span>
+                        <span>Human-centered, robust, fair, and trustworthy evolutionary AI in real-world applications</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 05. Paper submission -->
+        <section id="submission" class="section">
+            <div class="wrap">
+                <p class="kicker">03 / Call for papers</p>
+                <h2>Paper Submission</h2>
+                <div class="submission-grid">
+                    <div class="submission-copy">
+                        <p>We welcome original research contributions that have not been published or submitted for review elsewhere. Manuscripts must follow the IEEE conference format, with a maximum length of eight pages, including figures, tables, and references. Authors must anonymise their manuscripts for double-anonymous review. Papers submitted to the special session are subject to the same peer-review standards as regular conference contributions.</p>
+                        <h3>How to submit</h3>
+                        <ol class="steps">
+                            <li>Prepare your manuscript following the <a href="https://ieeecec.org/2027/initial-paper-submission-instructions" target="_blank" rel="noopener noreferrer">official full paper submission instructions</a>.</li>
+                            <li>Log in to the IEEE CEC 2027 submission portal through EDAS.</li>
+                            <li>Once the session is confirmed and listed in EDAS, select <strong>Explainable Evolutionary Intelligence (EvoXAI): Evolutionary Computation for XAI and XAI for Evolutionary Search.</strong></li>
+                            <li>Submit your full paper by 28 February 2027 .</li>
+                        </ol>
+                        <p>Accepted papers presented at the conference will be processed according to IEEE CEC 2027 publication policies and submitted for inclusion in the IEEE Xplore Digital Library.</p>
+                    </div>
+                    <aside class="submission-card">
+                        <p class="eyebrow">Full paper deadline</p>
+                        <div class="deadline">28 <span>February 2027</span></div>
+                        <ul class="requirements">
+                            <li>IEEE conference format</li>
+                            <li>Maximum eight pages</li>
+                            <li>Double-anonymous review</li>
+                        </ul>
+                        <a class="button primary" href="https://edas.info/N35695" target="_blank" rel="noopener noreferrer">Submit a Paper via EDAS ↗</a>
+                        <a class="light-link" href="https://ieeecec.org/2027/authors/call-for-papers" target="_blank" rel="noopener noreferrer">IEEE CEC 2027 Call for Papers</a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. Conference calendar -->
+        <section id="dates" class="section band">
+            <div class="wrap">
+                <p class="kicker">04 / Conference calendar</p>
+                <h2>Important Dates</h2>
+                <table class="dates-table" aria-label="Important conference dates">
+                    <tbody>
+                        <tr class="highlight-date">
+                            <th scope="row"><time datetime="2027-02-28">28 February 2027</time></th>
+                            <td>Full Paper Submission Deadline</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><time datetime="2027-04-07">7 April 2027</time></th>
+                            <td>Paper Acceptance Notification</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><time datetime="2027-05-01">1 May 2027</time></th>
+                            <td>Final Paper Submission Deadline</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><time datetime="2027-05-01">1 May 2027</time></th>
+                            <td>Early Registration Deadline</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">25–28 July 2027</th>
+                            <td>IEEE CEC 2027, Edinburgh</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="dates-note">The full paper deadline will not be extended. See the <a href="https://ieeecec.org/2027/" target="_blank" rel="noopener noreferrer">official IEEE CEC 2027 website</a> for the latest information.</p>
+            </div>
+        </section>
+
+        <!-- 07. Organizing committee -->
+        <section id="organizers" class="section">
+            <div class="wrap">
+                <p class="kicker">05 / Committee</p>
+                <h2>Special Session Organizers</h2>
+                <div class="people-grid">
+                    <article class="person">
+                        <div class="portrait">
+                            <span aria-hidden="true">DO</span>
+                            <img src="Organizers/Diego Oliva.jpeg" alt="Diego Oliva" width="160" height="160" loading="lazy" onerror="this.hidden=true">
+                        </div>
+                        <h3>Diego Oliva</h3>
+                        <p>Universidad de Guadalajara, Mexico</p>
+                        <a href="mailto:diego.oliva@cucei.udg.mx">diego.oliva@cucei.udg.mx</a>
+                    </article>
+                    <article class="person">
+                        <div class="portrait">
+                            <span aria-hidden="true">JR</span>
+                            <img src="Organizers/Jorge Ramos_Frutos.jpeg" alt="Jorge Ramos-Frutos" width="160" height="160" loading="lazy" onerror="this.hidden=true">
+                        </div>
+                        <h3>Jorge Ramos-Frutos</h3>
+                        <p>Tecnológico Nacional de México Jiquilpan, Mexico</p>
+                        <a href="mailto:jorgearmando.rf@jiquilpan.tecnm.mx">jorgearmando.rf@jiquilpan.tecnm.mx</a>
+                    </article>
+                    <article class="person">
+                        <div class="portrait">
+                            <span aria-hidden="true">OR</span>
+                            <img src="Organizers/Oscar Ramos Soto.jpeg" alt="Oscar Ramos-Soto" width="160" height="160" loading="lazy" onerror="this.hidden=true">
+                        </div>
+                        <h3>Oscar Ramos-Soto</h3>
+                        <p>Universidad de Guadalajara, Mexico</p>
+                        <a href="mailto:oscar.ramos9279@alumnos.udg.mx">oscar.ramos9279@alumnos.udg.mx</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 08. Footer -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <strong>EvoXAI 2027 | Special Session Proposal</strong>
+                <p>2027 IEEE Congress on Evolutionary Computation</p>
+            </div>
+            <div>
+                <p>This website is maintained by the special session organizers.</p>
+                <a href="https://ieeecec.org/2027/" target="_blank" rel="noopener noreferrer">Official IEEE CEC 2027 website ↗</a>
+            </div>
+            <a class="back-top" href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
